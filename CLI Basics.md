@@ -2,6 +2,38 @@
 # Windows CMD Commands 
 
 > **Command Prompt (CMD)** is a **command-line interpreter** in the Microsoft Windows operating system that allows users to interact with the computer by typing text-based commands instead of using a graphical user interface (GUI).
+
+## Table of Contents
+
+- [Opening the Command Prompt](#opening-the-command-prompt)
+- [Navigating Directories](#navigating-directories)
+- [Viewing Folder Contents with dir](#viewing-folder-contents-with-dir)
+- [Creating and Removing Folders](#creating-and-removing-folders)
+- [Copying and Moving Files](#copying-and-moving-files)
+- [Clearing the Screen](#clearing-the-screen)
+- [Checking Network Connectivity with ping](#checking-network-connectivity-with-ping)
+- [Accessing System Information](#accessing-system-information)
+- [Creating Batch Files](#creating-batch-files)
+- [Editing Files with notepad](#editing-files-with-notepad)
+- [Setting Environment Variables](#setting-environment-variables)
+- [Automating Tasks with tasklist and taskkill](#automating-tasks-with-tasklist-and-taskkill)
+- [Troubleshooting with chkdsk](#troubleshooting-with-chkdsk)
+- [Managing Services with sc](#managing-services-with-sc)
+- [System Control with shutdown](#system-control-with-shutdown)
+- [Scheduling Tasks with schtasks](#scheduling-tasks-with-schtasks)
+- [File Compression with compact](#file-compression-with-compact)
+- [Disk Usage with diskpart](#disk-usage-with-diskpart)
+- [Networking Utilities](#networking-utilities)
+- [File Permissions](#file-permissions)
+- [Using Wildcards](#using-wildcards)
+- [Exploring Hidden Directories](#exploring-hidden-directories)
+- [Customizing the Command Prompt](#customizing-the-command-prompt)
+- [Advanced Debugging with fc and findstr](#advanced-debugging-with-fc-and-findstr)
+- [Practical Scripts](#practical-scripts)
+- [Productivity Tips](#productivity-tips)
+
+---
+
 ## Opening the Command Prompt
 
 | Command                                          | Description                                       |
